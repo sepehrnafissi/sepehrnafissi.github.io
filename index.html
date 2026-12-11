@@ -3,184 +3,176 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sepehr Nafissi | FP&amp;A, Business Intelligence &amp; Analytics</title>
-  <meta name="description" content="Portfolio of Sepehr Nafissi: FP&A, forecasting and business intelligence work in SQL, Databricks, Power BI and n8n automation. Toronto, ON." />
-  <meta property="og:title" content="Sepehr Nafissi | FP&amp;A, BI &amp; Analytics Portfolio" />
-  <meta property="og:description" content="SQL, Databricks and Power BI dashboards, finance reporting and AI-assisted automation." />
-  <meta property="og:image" content="https://sepehrnafissi.github.io/images/db_mix_volume.jpg" />
+  <title>Sepehr Nafissi | FP&amp;A, BI &amp; Analytics</title>
+  <meta name="description" content="Sepehr Nafissi: FP&A, forecasting and BI in Toronto. Dashboards, SQL, Python training and n8n automation." />
+  <meta property="og:title" content="Sepehr Nafissi | FP&amp;A, BI &amp; Analytics" />
+  <meta property="og:description" content="Dashboards, SQL, team training and automation. Toronto." />
+  <meta property="og:image" content="https://sepehrnafissi.github.io/images/exec_overview.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=4" />
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
-  <!-- NAV -->
   <nav class="nav" id="nav">
     <div class="container nav-inner">
-      <a href="#top" class="nav-logo">SN</a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#databricks">Dashboards</a>
+      <a href="#top" class="nav-logo">Sepehr Nafissi</a>
+      <button class="nav-menu" id="navMenu" aria-label="Menu" aria-expanded="false">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#work">Work</a>
+        <a href="#teaching">Teaching</a>
         <a href="#sql">SQL</a>
         <a href="#automation">Automation</a>
-        <a href="#finance">Finance BI</a>
         <a href="#experience">Experience</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+        <a href="#offline">Off the clock</a>
+        <a href="#contact" class="nav-cta">Say hi</a>
       </div>
     </div>
   </nav>
 
   <!-- HERO -->
   <header class="hero" id="top">
-    <div class="hero-grid" aria-hidden="true"></div>
     <div class="container hero-inner">
-      <div class="hero-text">
-      <p class="pill"><span class="dot"></span>Toronto · FP&amp;A, BI &amp; Strategy</p>
-      <h1>Hi, I’m <span class="grad">Sepehr.</span></h1>
-      <p class="hero-lede">Part finance person, part SQL person, full-time <em>“why doesn’t this tie?”</em> investigator.</p>
-      <p class="hero-sub">I build the dashboards leadership actually opens, then explain what the numbers mean before anyone has to ask.</p>
+      <p class="eyebrow">Toronto · FP&amp;A, BI &amp; Strategy</p>
+      <h1>Sepehr Nafissi</h1>
+      <p class="lede">I turn messy data into dashboards leadership actually opens, then explain what the numbers mean <em>before</em> anyone asks.</p>
+      <p class="aside">Also the person who asks “why doesn’t this tie?” at 8:55 a.m.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#databricks">View dashboards</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/sepehrnafissi/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn btn-ghost" href="mailto:sepehr.nafissi@gmail.com">Email</a>
+        <a class="btn btn-dark" href="#work">See the work ↓</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/sepehrnafissi/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-line" href="mailto:sepehr.nafissi@gmail.com">Email</a>
       </div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <img class="art-back" src="images/db_revenue_arpu.jpg" alt="" />
-        <img class="art-front" src="images/db_mix_volume.jpg" alt="" />
-        <div class="art-chip chip-a"><b>15+</b> dashboards live</div>
-        <div class="art-chip chip-b"><b>Up to 60%</b> faster month-end</div>
-      </div>
+      <dl class="facts">
+        <div><dt>15+</dt><dd>dashboards in production</dd></div>
+        <div><dt>60%</dt><dd>faster month-end, at best</dd></div>
+        <div><dt>5+</dt><dd>business units in FP&amp;A</dd></div>
+        <div><dt>150+</dt><dd>node n8n automation</dd></div>
+      </dl>
     </div>
   </header>
 
   <!-- ABOUT -->
-  <section class="section about" id="about">
-    <div class="container about-grid">
+  <section class="section" id="about">
+    <div class="container two">
       <div>
-        <p class="kicker">About me</p>
-        <h2>I like the whole trip, from raw data to a decision.</h2>
-        <p class="bio">
-          Right now I’m a <strong>Senior Analyst in Forecasting &amp; Planning at Xplore</strong>. I build and look after
-          <strong>15+ Databricks and Power BI dashboards</strong> on subscribers, churn, ARPU and revenue. When the source
-          tables change overnight (they do, a lot), I’m the one fixing the SQL before the 9 a.m. meeting. Every morning I also
-          run a quick session with Data Science so broken numbers get fixed instead of quietly shared.
-        </p>
-        <p class="bio">
-          I started in Accounts Payable at <strong>WPP Media</strong> and worked my way up to <strong>Finance Manager, FP&amp;A</strong>,
-          running close, budgets and forecasts for 5+ business units. Along the way I cut our month-end reporting time by up to 60%,
-          which made a lot of people happier on the last day of the month.
-        </p>
-        <p class="bio">
-          Outside work hours, I build automations in <strong>n8n</strong> and <strong>Claude</strong>. The AI does the boring
-          parts; I still check every number.
-        </p>
-        <div class="tags">
-          <span>SQL</span><span>Databricks</span><span>Power BI (DAX)</span><span>Excel</span>
-          <span>FP&amp;A &amp; Forecasting</span><span>Variance Analysis</span><span>KPI Design</span>
-          <span>n8n</span><span>AI-Assisted Analytics</span><span>Executive Reporting</span><span>Tableau</span>
-        </div>
+        <p class="kicker">About</p>
+        <h2>From accounts payable to the exec dashboard.</h2>
       </div>
-      <div class="stats">
-        <div class="stat reveal"><b>15+</b><span>executive dashboards in Databricks &amp; Power BI</span></div>
-        <div class="stat reveal"><b>Up to 60%</b><span>faster month-end reporting cycle</span></div>
-        <div class="stat reveal"><b>5+</b><span>business units supported in FP&amp;A</span></div>
-        <div class="stat reveal"><b>150+</b><span>node automation workflow built in n8n</span></div>
+      <div class="prose">
+        <p>I’m a <strong>Senior Analyst, Forecasting &amp; Planning at Xplore</strong>. I build and run the dashboards on subscribers, churn, ARPU and revenue, and I fix the SQL when the source tables change overnight (they do).</p>
+        <p>Before that I went from AP to <strong>Finance Manager, FP&amp;A at WPP Media</strong> in about two years, running close, budgets and forecasts for 5+ business units.</p>
+        <p class="tags">SQL · Databricks · Power BI · Python · Excel · Forecasting · Variance analysis · n8n · Claude</p>
       </div>
     </div>
   </section>
 
-  <!-- FEATURED: MIX TOGGLE -->
-  <section class="section alt" id="databricks">
+  <!-- WORK -->
+  <section class="section alt" id="work">
     <div class="container">
-      <p class="kicker">Databricks dashboards</p>
-      <h2>Dashboards people actually open</h2>
-      <p class="section-sub">Subscriber, pricing, revenue and funnel reporting I build in Databricks on top of my own SQL, and keep working while the data underneath keeps moving.</p>
+      <p class="kicker">Selected work</p>
+      <h2>Dashboards</h2>
+      <p class="note top">All rebuilt with made-up numbers. The real ones stay at work.</p>
 
-      <article class="featured reveal">
-        <div class="featured-media">
+      <!-- NEW: Executive pulse -->
+      <article class="feature reveal">
+        <div class="carousel" data-gallery="pulse">
+          <div class="track">
+            <button class="slide img-btn" data-full="images/exec_overview.jpg" data-title="Executive pulse · Overview and scorecard"><img src="images/exec_overview.jpg" alt="Executive pulse overview with KPI tiles and scorecard" /></button>
+            <button class="slide img-btn" data-full="images/exec_activity.jpg" data-title="Executive pulse · Monthly subscriber activity"><img src="images/exec_activity.jpg" alt="Monthly gross adds, churn and net change chart" loading="lazy" /></button>
+            <button class="slide img-btn" data-full="images/exec_province.jpg" data-title="Executive pulse · Province, class and speed tier"><img src="images/exec_province.jpg" alt="Subscriber table by province, comp class and speed tier" loading="lazy" /></button>
+            <button class="slide img-btn" data-full="images/exec_revenue.jpg" data-title="Executive pulse · Revenue bridge"><img src="images/exec_revenue.jpg" alt="Access revenue waterfall bridge" loading="lazy" /></button>
+          </div>
+          <div class="car-ctrl"><button class="car-prev" aria-label="Previous">←</button><span class="car-count">1 / 4</span><button class="car-next" aria-label="Next">→</button></div>
+        </div>
+        <div class="feature-body">
+          <span class="badge new">New</span>
+          <h3>Executive pulse</h3>
+          <p>One link the exec team opens every month: scorecard, subscribers, revenue bridge and growth. Built with Claude, access for executives only.</p>
+          <p class="meta">4 tabs · filters by platform, province, speed · 13‑month trends</p>
+        </div>
+      </article>
+
+      <!-- Mix toggle -->
+      <article class="feature reveal">
+        <div class="feature-media">
           <div class="toggle" role="tablist" aria-label="Display mode">
-            <span class="toggle-label">Display mode</span>
             <button class="toggle-btn active" data-mode="volume" role="tab" aria-selected="true">Volume</button>
             <button class="toggle-btn" data-mode="percent" role="tab" aria-selected="false">Mix %</button>
           </div>
-          <button class="img-btn" data-full="images/db_mix_volume.jpg" data-title="Subscriber Activity | Mix Report" id="mixBtn">
-            <img id="mixImg" src="images/db_mix_volume.jpg" alt="Subscriber activity mix report dashboard, volume view" />
+          <button class="img-btn" data-full="images/db_mix_volume.jpg" data-title="Subscriber activity · Volume / Mix %" id="mixBtn">
+            <img id="mixImg" src="images/db_mix_volume.jpg" alt="Subscriber activity mix report, volume view" loading="lazy" />
           </button>
         </div>
-        <div class="featured-body">
-          <div class="badges"><span class="badge db">Databricks</span><span class="badge muted">Featured</span></div>
-          <h3>Subscriber Activity: Volume / Mix % Report</h3>
-          <p>Leaders kept asking two questions: <em>how many?</em> and <em>what share?</em> Instead of building two reports, I added a <strong>display-mode switch</strong> that flips every chart between volume and mix %. Go ahead, try the toggle.</p>
-          <ul class="checks">
-            <li>Volume / Mix % parameter driving all charts</li>
-            <li>Gross adds and installs by product line</li>
-            <li>Speed-tier and sales-channel mix by month</li>
-            <li>Year, product, province and channel filters</li>
-          </ul>
+        <div class="feature-body">
+          <span class="badge">Databricks</span>
+          <h3>Volume or mix %? Both.</h3>
+          <p>Leaders asked “how many?” and “what share?” in the same meeting. One switch flips every chart. Try it.</p>
         </div>
       </article>
 
       <div class="grid">
         <article class="card reveal">
-          <button class="img-btn" data-full="images/db_plan_changes.jpg" data-title="Plan Changes | Price Impact Analysis"><img src="images/db_plan_changes.jpg" alt="Plan changes and price impact dashboard" loading="lazy" /></button>
-          <div class="card-body">
-            <div class="badges"><span class="badge db">Databricks</span><span class="cat">Pricing &amp; Plan Mix</span></div>
-            <h3>Plan Changes &amp; Price Impact</h3>
-            <p>Every time a customer changes plans, did we gain or lose money? This one sorts each change into up, down or neutral and adds up the price impact.</p>
-            <ul class="checks"><li>Change-type classification in SQL</li><li>Upgrade / downgrade rate KPI tiles</li><li>Product-level trend for planning discussions</li></ul>
-          </div>
+          <button class="img-btn" data-full="images/db_plan_changes.jpg" data-title="Plan changes &amp; price impact"><img src="images/db_plan_changes.jpg" alt="Plan changes and price impact dashboard" loading="lazy" /></button>
+          <h3>Plan changes &amp; price impact</h3>
+          <p>Did that plan change make us money or cost us? Up, down or flat, added up.</p>
         </article>
         <article class="card reveal">
-          <button class="img-btn" data-full="images/db_revenue_arpu.jpg" data-title="Revenue &amp; ARPU | Executive Summary"><img src="images/db_revenue_arpu.jpg" alt="Revenue and ARPU executive summary dashboard" loading="lazy" /></button>
-          <div class="card-body">
-            <div class="badges"><span class="badge db">Databricks</span><span class="cat">Revenue &amp; ARPU</span></div>
-            <h3>Revenue &amp; ARPU Executive Summary</h3>
-            <p>The one-pager for leadership: how many customers we have, what they pay on average, and how we’re doing against budget.</p>
-            <ul class="checks"><li>Headline KPI tiles with budget comparison</li><li>ARPU trend by product line</li><li>Product and speed-tier mix</li></ul>
-          </div>
+          <button class="img-btn" data-full="images/db_revenue_arpu.jpg" data-title="Revenue &amp; ARPU summary"><img src="images/db_revenue_arpu.jpg" alt="Revenue and ARPU summary dashboard" loading="lazy" /></button>
+          <h3>Revenue &amp; ARPU</h3>
+          <p>The one-pager: customers, what they pay, and how we’re doing vs budget.</p>
         </article>
         <article class="card reveal">
-          <button class="img-btn" data-full="images/db_net_adds_churn.jpg" data-title="Net Adds &amp; Churn | Subscriber Bridge"><img src="images/db_net_adds_churn.jpg" alt="Net adds and churn subscriber bridge dashboard" loading="lazy" /></button>
-          <div class="card-body">
-            <div class="badges"><span class="badge db">Databricks</span><span class="cat">Subscribers &amp; Churn</span></div>
-            <h3>Net Adds &amp; Churn Bridge</h3>
-            <p>Customers in, customers out, and what’s left over each month, plus <em>why</em> people leave and which products churn most.</p>
-            <ul class="checks"><li>Monthly subscriber bridge with net adds line</li><li>Disconnects by reason</li><li>Churn rate by product</li></ul>
-          </div>
+          <button class="img-btn" data-full="images/db_net_adds_churn.jpg" data-title="Net adds &amp; churn bridge"><img src="images/db_net_adds_churn.jpg" alt="Net adds and churn bridge dashboard" loading="lazy" /></button>
+          <h3>Net adds &amp; churn</h3>
+          <p>Customers in, customers out, and why they left.</p>
         </article>
         <article class="card reveal">
-          <button class="img-btn" data-full="images/db_conversion.jpg" data-title="Lead-to-Install Conversion | Funnel Tracker"><img src="images/db_conversion.jpg" alt="Lead to install conversion funnel dashboard" loading="lazy" /></button>
-          <div class="card-body">
-            <div class="badges"><span class="badge db">Databricks</span><span class="cat">Funnel &amp; Conversion</span></div>
-            <h3>Lead-to-Install Conversion Tracker</h3>
-            <p>Of all the people who showed interest, how many actually got installed? Split by channel and product for the weekly review.</p>
-            <ul class="checks"><li>Channel and product conversion trends</li><li>Blended and trailing conversion rate</li><li>YTD summary tables with grand totals</li></ul>
-          </div>
+          <button class="img-btn" data-full="images/db_conversion.jpg" data-title="Lead-to-install conversion"><img src="images/db_conversion.jpg" alt="Lead to install conversion dashboard" loading="lazy" /></button>
+          <h3>Lead-to-install conversion</h3>
+          <p>Of everyone who showed interest, who actually got installed?</p>
         </article>
       </div>
     </div>
   </section>
 
+  <!-- TEACHING -->
+  <section class="section" id="teaching">
+    <div class="container">
+      <p class="kicker">Teaching</p>
+      <h2>I’d rather teach it once than do it forever.</h2>
+      <article class="feature reverse reveal">
+        <div class="carousel" data-gallery="train">
+          <div class="track">
+            <button class="slide img-btn" data-full="images/train_sql_home.jpg" data-title="SQL trainer · Lessons and practice"><img src="images/train_sql_home.jpg" alt="SQL trainer home with lessons and runnable query" loading="lazy" /></button>
+            <button class="slide img-btn" data-full="images/train_sql_quiz.jpg" data-title="SQL trainer · Quiz"><img src="images/train_sql_quiz.jpg" alt="SQL quiz question about join fan-out" loading="lazy" /></button>
+            <button class="slide img-btn" data-full="images/train_py_lesson.jpg" data-title="Python trainer · Lesson"><img src="images/train_py_lesson.jpg" alt="Python trainer first lesson" loading="lazy" /></button>
+            <button class="slide img-btn" data-full="images/train_py_challenge.jpg" data-title="Python trainer · Challenge"><img src="images/train_py_challenge.jpg" alt="Python pandas merge challenge" loading="lazy" /></button>
+          </div>
+          <div class="car-ctrl"><button class="car-prev" aria-label="Previous">←</button><span class="car-count">1 / 4</span><button class="car-next" aria-label="Next">→</button></div>
+        </div>
+        <div class="feature-body">
+          <span class="badge new">New</span>
+          <h3>SQL &amp; Python trainers</h3>
+          <p>I built these for the junior analysts on my team. Short lessons, code that runs in the browser, instant checks.</p>
+          <p class="meta">50 SQL challenges · 55-question quiz · 20 Python lessons · 100 pandas challenges</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- SQL -->
-  <section class="section" id="sql">
-    <div class="container sql-grid">
+  <section class="section alt" id="sql">
+    <div class="container two">
       <div>
         <p class="kicker">Under the hood</p>
         <h2>Yes, I write the SQL myself.</h2>
-        <p class="section-sub left">No waiting in a ticket queue for someone else to pull the data. Here’s a simplified version of the query pattern behind the plan-change and Volume / Mix % views:</p>
-        <ul class="checks">
-          <li><b>CASE mapping</b> rolls raw product codes into reporting product lines</li>
-          <li><b>Conditional aggregation</b> splits changes by type in one pass</li>
-          <li><b>Window functions</b> calculate mix % within each month</li>
-          <li><b>Partial-month exclusion</b> keeps trends comparable</li>
-        </ul>
-        <p class="note">Table and column names changed to protect the innocent.</p>
+        <p class="prose-sm">No ticket queue. This is the pattern behind the plan-change and mix views: CASE mapping, conditional sums, window functions, and no half-finished months.</p>
+        <p class="note">Table names changed to protect the innocent.</p>
       </div>
       <div class="code-window reveal">
-        <div class="code-bar"><i></i><i></i><i></i><span>plan_changes_mix.sql</span></div>
+        <div class="code-bar"><span>plan_changes_mix.sql</span></div>
 <pre><code id="sqlCode">-- Plan changes by product line, with volume and mix %
 WITH changes AS (
     SELECT
@@ -194,12 +186,10 @@ WITH changes AS (
         COUNT(*)                                  AS plan_changes,
         SUM(CASE WHEN change_type = 'Accretive'
                  THEN 1 ELSE 0 END)               AS accretive,
-        SUM(CASE WHEN change_type = 'Dilutive'
-                 THEN 1 ELSE 0 END)               AS dilutive,
         SUM(price_delta)                          AS price_impact
     FROM analytics.plan_changes
     WHERE customer_segment = 'Residential'
-      -- exclude the current, partial month
+      -- skip the current, partial month
       AND change_date &lt; DATE_TRUNC('month', CURRENT_DATE)
     GROUP BY 1, 2
 )
@@ -220,102 +210,109 @@ ORDER BY month, product_line;</code></pre>
   </section>
 
   <!-- AUTOMATION -->
-  <section class="section alt" id="automation">
+  <section class="section" id="automation">
     <div class="container">
       <p class="kicker">Automation &amp; AI</p>
-      <h2>Because copy-paste is not a career plan.</h2>
-      <p class="section-sub">A side project that got a little out of hand: a 150+ node n8n pipeline that runs on its own schedule, uses AI with checks at every step, and keeps a log of everything it does.</p>
-      <article class="featured wide reveal">
-        <button class="img-btn" data-full="images/n8n_workflow.jpg" data-title="n8n Automation Workflow (simplified)"><img src="images/n8n_workflow.jpg" alt="Simplified n8n automation workflow" loading="lazy" /></button>
-        <div class="pipeline">
-          <div><b>1</b><h4>Trigger &amp; intake</h4><p>Scheduled trigger reads the next item from a Google Sheets queue and stops cleanly when there is nothing to process.</p></div>
-          <div><b>2</b><h4>AI generation with checks</h4><p>LLM steps (OpenAI, Claude, Gemini) return structured JSON that is validated against a schema and a scoring threshold; failures are repaired or revised automatically.</p></div>
-          <div><b>3</b><h4>Parallel processing</h4><p>Branches call external APIs, run vision-based relevance checks, convert files and upload them to cloud storage with QC.</p></div>
-          <div><b>4</b><h4>Retries &amp; run log</h4><p>Status polling, retry with backoff, failure alerts, and a run log that records every step for traceability.</p></div>
+      <h2>Copy-paste is not a career plan.</h2>
+      <article class="feature reveal">
+        <div class="feature-media">
+          <button class="img-btn" data-full="images/n8n_workflow.jpg" data-title="n8n workflow (simplified)"><img src="images/n8n_workflow.jpg" alt="Simplified n8n automation workflow" loading="lazy" /></button>
         </div>
-        <p class="note center">Simplified recreation. The real one is messier, like all real ones.</p>
+        <div class="feature-body">
+          <span class="badge">n8n</span>
+          <h3>A side project that got out of hand</h3>
+          <p>150+ nodes that run on a schedule. AI drafts, code checks, retries, and logs every step.</p>
+          <p class="meta">Simplified. The real one is messier, like all real ones.</p>
+        </div>
       </article>
     </div>
   </section>
 
-  <!-- FINANCE BI -->
-  <section class="section" id="finance">
+  <!-- FINANCE -->
+  <section class="section alt" id="finance">
     <div class="container">
       <p class="kicker">Where it started</p>
       <h2>Finance reporting, minus the 40-tab spreadsheet</h2>
-      <p class="section-sub">The kind of month-end, reforecast and net sales views I built for CFO and VP Finance reviews, recreated with made-up numbers.</p>
       <div class="grid three">
         <article class="card reveal">
-          <button class="img-btn" data-full="images/pbi_variance_reforecast.jpg" data-title="Forecast Attainment &amp; Variance vs Reforecast"><img src="images/pbi_variance_reforecast.jpg" alt="Forecast attainment and variance vs reforecast Power BI dashboard" loading="lazy" /></button>
-          <div class="card-body">
-            <div class="badges"><span class="badge pbi">Power BI</span><span class="cat">Forecasting &amp; Variance</span></div>
-            <h3>Forecast Attainment &amp; Variance</h3>
-            <p>Actuals vs. quarterly reforecast with an attainment gauge, a waterfall by business unit, and top and bottom variance drivers.</p>
-          </div>
+          <button class="img-btn" data-full="images/pbi_variance_reforecast.jpg" data-title="Forecast attainment &amp; variance"><img src="images/pbi_variance_reforecast.jpg" alt="Forecast attainment and variance Power BI dashboard" loading="lazy" /></button>
+          <h3>Forecast vs reforecast</h3><p>Where we landed and which unit moved it.</p>
         </article>
         <article class="card reveal">
-          <button class="img-btn" data-full="images/pbi_netsales_clients.jpg" data-title="Net Sales by Unit &amp; Client Concentration"><img src="images/pbi_netsales_clients.jpg" alt="Net sales by unit and client concentration Power BI dashboard" loading="lazy" /></button>
-          <div class="card-body">
-            <div class="badges"><span class="badge pbi">Power BI</span><span class="cat">Revenue Intelligence</span></div>
-            <h3>Net Sales &amp; Client Concentration</h3>
-            <p>Net sales by business unit, top clients by share of total, concentration gauges, and a trendline vs. prior year.</p>
-          </div>
+          <button class="img-btn" data-full="images/pbi_netsales_clients.jpg" data-title="Net sales &amp; client concentration"><img src="images/pbi_netsales_clients.jpg" alt="Net sales and client concentration Power BI dashboard" loading="lazy" /></button>
+          <h3>Net sales &amp; clients</h3><p>Who pays the bills, and how much we depend on them.</p>
         </article>
         <article class="card reveal">
-          <button class="img-btn" data-full="images/tableau_retail_sales.png" data-title="Sales &amp; Performance Analysis"><img src="images/tableau_retail_sales.png" alt="Tableau sales and performance analysis dashboard" loading="lazy" /></button>
-          <div class="card-body">
-            <div class="badges"><span class="badge tab">Tableau</span><span class="cat">Sales Analysis</span></div>
-            <h3>Sales &amp; Performance Analysis</h3>
-            <p>Revenue trend, top customers and revenue by country, built on a public online-retail dataset with interactive filters.</p>
-          </div>
+          <button class="img-btn" data-full="images/tableau_retail_sales.png" data-title="Sales &amp; performance (Tableau)"><img src="images/tableau_retail_sales.png" alt="Tableau sales and performance dashboard" loading="lazy" /></button>
+          <h3>Sales &amp; performance</h3><p>Tableau, on a public retail dataset.</p>
         </article>
       </div>
     </div>
   </section>
 
   <!-- EXPERIENCE -->
-  <section class="section alt" id="experience">
-    <div class="container">
-      <p class="kicker">Experience</p>
-      <h2>How I got here</h2>
+  <section class="section" id="experience">
+    <div class="container two">
+      <div>
+        <p class="kicker">Experience</p>
+        <h2>How I got here</h2>
+      </div>
       <ol class="timeline">
-        <li class="reveal"><span class="when">May 2026 – Present</span><h4>Senior Analyst, Forecasting &amp; Planning</h4><p class="org">Xplore Inc.</p><p>Forecast inputs, 15+ SQL-based dashboards and executive performance reporting across Fibre, Fixed Wireless/5G and Satellite.</p></li>
-        <li class="reveal"><span class="when">Jan 2026 – May 2026</span><h4>Finance Manager, FP&amp;A</h4><p class="org">WPP Media</p><p>FP&amp;A for 5+ business units; month-end reporting cycle cut by up to 60%.</p></li>
-        <li class="reveal"><span class="when">May 2024 – Dec 2025</span><h4>Financial Analyst, FP&amp;A</h4><p class="org">WPP Media</p><p>Month-end close, accruals, reconciliations, budgets and reforecasts.</p></li>
-        <li class="reveal"><span class="when">Oct 2023 – May 2024</span><h4>Accounting Analyst, Accounts Payable</h4><p class="org">WPP Media</p><p>High-volume invoice processing and reconciliation.</p></li>
+        <li class="reveal"><span class="when">May 2026 – now</span><h4>Senior Analyst, Forecasting &amp; Planning</h4><p class="org">Xplore Inc.</p><p>Forecasts, 15+ SQL dashboards and exec reporting across Fibre, 5G/Fixed Wireless and Satellite.</p></li>
+        <li class="reveal"><span class="when">Jan 2026 – May 2026</span><h4>Finance Manager, FP&amp;A</h4><p class="org">WPP Media</p><p>FP&amp;A for 5+ business units. Month-end reporting up to 60% faster.</p></li>
+        <li class="reveal"><span class="when">May 2024 – Dec 2025</span><h4>Financial Analyst, FP&amp;A</h4><p class="org">WPP Media</p><p>Close, accruals, reconciliations, budgets and reforecasts.</p></li>
+        <li class="reveal"><span class="when">Oct 2023 – May 2024</span><h4>Accounting Analyst, Accounts Payable</h4><p class="org">WPP Media</p><p>A lot of invoices. Character building.</p></li>
         <li class="reveal"><span class="when">2022 – 2023</span><h4>MBA, Finance &amp; Accounting</h4><p class="org">University of Windsor</p></li>
       </ol>
     </div>
   </section>
 
+  <!-- OFF THE CLOCK -->
+  <section class="section alt" id="offline">
+    <div class="container">
+      <p class="kicker">Off the clock</p>
+      <h2>Things I do when the dashboards refresh themselves</h2>
+      <ul class="interests">
+        <li class="reveal"><b>Gym</b><span>Most days. Leg day is non-negotiable, sadly.</span></li>
+        <li class="reveal"><b>Board games</b><span>Friends, snacks, and arguing over the rules for 20 minutes.</span></li>
+        <li class="reveal"><b>Music festivals</b><span>Front half of the crowd, every summer.</span></li>
+        <li class="reveal"><b>Travel</b><span>Always planning the next trip, usually in a spreadsheet.</span></li>
+        <li class="reveal"><b>NBA</b><span>League Pass on, phone open to the box score.</span></li>
+      </ul>
+    </div>
+  </section>
+
   <!-- CONTACT -->
   <section class="contact" id="contact">
-    <div class="container contact-inner">
+    <div class="container">
       <h2>Let’s talk numbers.</h2>
-      <p>Or anything else, really. I’m open to FP&amp;A, Strategy &amp; Operations and BI roles in Toronto and across Canada.</p>
-      <div class="hero-actions center">
-        <a class="btn btn-primary light" href="mailto:sepehr.nafissi@gmail.com">sepehr.nafissi@gmail.com</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/sepehrnafissi/" target="_blank" rel="noopener">LinkedIn</a>
+      <p>Or anything else. Open to FP&amp;A, strategy and BI roles in Toronto and across Canada.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="mailto:sepehr.nafissi@gmail.com">sepehr.nafissi@gmail.com</a>
+        <a class="btn btn-line light" href="https://www.linkedin.com/in/sepehrnafissi/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
   </section>
 
   <footer class="footer">
-    <div class="container">
-      <p>Every dashboard here is rebuilt with made-up data. The real numbers stay with the people who own them.</p>
+    <div class="container footer-inner">
+      <p>Every dashboard here uses made-up data and a made-up brand.</p>
       <p>© 2026 Sepehr Nafissi</p>
     </div>
   </footer>
 
-  <!-- MODAL -->
+  <a href="#top" class="to-top" id="toTop" aria-label="Back to top">↑</a>
+
   <div class="modal" id="modal" aria-hidden="true">
     <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <button class="modal-nav prev" id="modalPrev" aria-label="Previous">←</button>
     <figure>
       <img id="modalImg" src="" alt="" />
       <figcaption id="modalCap"></figcaption>
     </figure>
+    <button class="modal-nav next" id="modalNext" aria-label="Next">→</button>
   </div>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
